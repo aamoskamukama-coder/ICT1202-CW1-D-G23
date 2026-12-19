@@ -1,0 +1,1 @@
+SRC (SOURCE CODE) FOLDER Put here: the C program (.c files). Who: the coders. Take turns on the .c file and say so in the group chat before you edit it. Example: cw1_g447.c
