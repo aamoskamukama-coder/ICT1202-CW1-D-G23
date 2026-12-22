@@ -1,0 +1,16 @@
+Name: 
+      Namuleme Christine 
+REG NO: 
+      VU-BSF-2607-3348-DAY 
+Role : 
+      Flow chart design 
+
+What I produced : 
+   A flow chart of the whole program includig the ReamMe file illustrating the usage of the flow chart  
+
+Commit SSH
+ 1-557381058d485e8129f664d60ebb8139e245bfc5
+   Group 23 flow chart
+
+ 2-39c5d7c4caaf60310dc89123c257d7fcb6100086
+   About flow chart
