@@ -1,0 +1,1 @@
+CONTRIBUTIONS FOLDER Put here: one contribution statement from EVERY member. Who: every member writes and commits their own file. Example: CONTRIBUTION_Nakato.txt
