@@ -1,0 +1,11 @@
+Name: Mulooki Samuel Emmanuel
+Reg. number: VU-BCD-2607-0723-DAY
+Role: Coder
+
+What I Produced:
+- I coded the helper function, print_with_commas.which displays amounts with the thousands seperators in the main program.
+-I defined constants for prices,coopertive levy,weight limits and also the member status collection as well as the weight of the beans for users.
+-I added input validation that rejects invalid entries, using the conditional statements to apply correct prices and levy for members and non-members.
+-Program then calculates VALUE OF BEANS and AMOUNT PAID then prints a receipt in UGX.
+
+My Main Commits ( short commit IDs )
