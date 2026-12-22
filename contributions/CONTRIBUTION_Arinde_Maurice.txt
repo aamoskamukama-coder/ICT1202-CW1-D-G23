@@ -1,0 +1,17 @@
+# CONTRIBUTION STATEMENT
+
+Name: Arinde Maurice  
+Reg. number: VU-BCS-2607-1956-DAY  
+Role: Programmer
+
+What I produced:
+- Updated the project implementation and refined the program outputs.
+- Edited and improved the output presentation for better readability.
+- Maintained the project repository by removing misplaced image files.
+- Cleaned up the test directory by removing unnecessary test images.
+
+My main commits (short commit IDs):
+- `5e60b6b` – Updated project work and edited program outputs.
+- `8190610` – Removed misplaced image.
+- `405c179` – Removed test1.png.
+- `be74910` – Removed test2.png.
