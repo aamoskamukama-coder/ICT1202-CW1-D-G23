@@ -9,3 +9,4 @@ What I Produced:
 -Program then calculates VALUE OF BEANS and AMOUNT PAID then prints a receipt in UGX.
 
 My Main Commits ( short commit IDs )
+1dbd648f97817be966eb1b91dd6df8cf68e8618f  persnl test row for mulooki
