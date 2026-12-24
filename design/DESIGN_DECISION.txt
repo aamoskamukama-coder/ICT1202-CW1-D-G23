@@ -1,0 +1,54 @@
+    DECISION MADE
+  Produce Buying - Case 28, Version D
+  PRIMCROP G23 FAERMERS' COOPERATIVE
+   Day Cohort Group 23
+
+   NAMED CONSTANTS
+
+           MEMBER_PRICE = 3,200
+           NON_MEMBER_PRICE = 3,000
+           COOPERATIVE_LEVY = 5,000
+           MIN_WEIGHT = 10
+           MAX_WEIGHT = 20,000
+
+    INPUTS
+
+         member = 1 for YES, 0 for NO
+         weight = weight of beans in kg
+
+    DECISIONS 
+
+DECISION 1: Is member 1 or 0?
+- IF member is NOT 1 AND NOT 0
+  THEN DISPLAY: Rejected: Cooperative member must be 1 or 0. No slip printed.
+  THEN STOP
+- ELSE go to DECISION 2
+
+DECISION 2: Is weight 10 to 20,000?
+- IF weight < 10 OR weight > 20,000
+  THEN DISPLAY: Rejected: Weight must be from 10 to 20,000 kg. No slip printed.
+  THEN STOP
+- ELSE go to DECISION 3
+
+DECISION 3: Is member = 1?
+- IF YES (member = 1)
+  THEN SET price = MEMBER_PRICE (3,200)
+  THEN SET levy = 0
+- IF NO (member = 0)
+  THEN SET price = NON_MEMBER_PRICE (3,000)
+  THEN SET levy = COOPERATIVE_LEVY (5,000)
+
+4. CALCULATIONS
+
+value = price * weight
+amount_paid = value - levy
+
+5. OUTPUT
+
+DISPLAY Receipt (UGX):
+- Price per kg
+- Value of beans
+- Levy
+- Amount paid
+THEN STOP
+
