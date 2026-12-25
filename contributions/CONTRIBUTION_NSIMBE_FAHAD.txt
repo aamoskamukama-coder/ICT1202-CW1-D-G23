@@ -1,4 +1,4 @@
- CONTRIBUTION STATEMENT
+CONTRIBUTION STATEMENT
 
 Course: ICT 1202 – Programming Fundamentals
 Coursework: Coursework One – Decision Problems
@@ -9,19 +9,15 @@ Role: Design Decision
 My Contributions
 
 1. Documented the design decisions made during program development.
-2. Explained the choice of programming language, variables and data types.
-3. Tested the C program using Cxxdroid.
-4. Verified member and non-member payment calculations.
-5. Captured screenshots as evidence of testing.
+2. Tested the C program using Cxxdroid.
+3. Verified member and non-member payment calculations using the correct registration-number-based test data.
+4. Captured screenshots as evidence of testing.
 
 Conclusion
 
 I contributed to the documentation and testing of our group's Produce Buying program.
 
-Name: Nsimbe fahad
-
-Registration number: VU-BCD-2607-2244-DAY 
-
-GitHub Username: nsimbefahad30-hue. 
-
-Date: fri 25th dec
+Name: Nsimbe Fahad
+Registration Number: VU-BCD-2607-2244-DAY
+GitHub Username: nsimbefahad30-hue
+Date: Friday, 25th December 2026
