@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 
-/* function helper to print a whole number with commas */
+/* making numbers printable with commas */
 
 void print_with_commas(long long num) {
     char text[32];
@@ -16,7 +16,7 @@ void print_with_commas(long long num) {
     }
     }
 
-/* reads one whole number that must be alone on its line */
+/* putting oprions to be chosen. */
 int read_whole_number(int *value) {
     int next;
 
@@ -25,7 +25,7 @@ int read_whole_number(int *value) {
     }
     
 
-    /* allow trailing spaces, reject anything else */
+    /* setting parameters for which to work with... */
     do {
         next = getchar();
     } while (next == ' ' || next == '\t' || next == '\r');
@@ -36,7 +36,7 @@ int read_whole_number(int *value) {
 
 int main(void) 
 {
-    /* Named constants */
+    /* putting  constants these are the variables that wont change */
     const int MEMBER_PRICE = 3200;
     const int NON_MEMBER_PRICE = 3000;
     const int COOPERATIVE_LEVY = 5000;
@@ -50,12 +50,12 @@ int main(void)
     long long value_of_beans;
     long long amount_paid;
 
-    /* Startup info */
+    /* title for the business */
     printf("Program: Produce Buying\n");
     printf("Business: primecrop G23 Farmers Cooperative\n");
     printf(" Day Cohort Group 23\n\n");
 
-    /* Ask for inputs in order */
+    /* working stage asking all relevant qns in the work*/
     printf("Cooperative member (1 = yes, 0 = no): ");
     if (scanf("%d", &member) != 1) {
         printf("Rejected: Cooperative member must be 1 or 0. No slip printed.\n");
@@ -67,6 +67,7 @@ int main(void)
         return 1;
     }
 
+     /* puting logik for wieght of beans*/
     printf("Weight of beans in kg (10 to 20000): ");
     if (scanf("%d", &weight) != 1) {
         printf("Rejected: Weight must be a whole number. No slip printed.\n");
@@ -90,7 +91,7 @@ int main(void)
     value_of_beans = (long long)price_per_kg * weight;
     amount_paid = value_of_beans - levy;
 
-    /* Receipt */
+    /* Receipt Generation...this is our output, pliz dont scam us*/
     printf("\n--- Receipt (UGX) ---\n");
 
     printf("%-16s ", "Price per kg:");
