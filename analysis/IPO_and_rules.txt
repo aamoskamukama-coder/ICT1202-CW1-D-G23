@@ -1,0 +1,48 @@
+ICT1202 -COURSEWORKK 1 
+CASE 28, VERSION D: PRODUCE BUYING
+PART A : PROBLEM ANALYSIS AND IPO TABLE 
+PROBLEM DESCRIPTION 
+The program caculate the amount paid to a farmers who delivers beans to a cooperative. it considers the farmers is a cooperative member or a non member and the weight of beans delivered.
+
+INPUT-PROCESS-OUTPUT (IPO) TABLE
+INPUT:
+Cooperative membership(1=yes, 0=no)
+Weight of beans in kilograms
+
+PROCESS:
+Check whether the farmer is a member.
+Validate membership input.
+Validate weight (10 to 20000 kg).
+Select the correct price per kilogram.
+caculate the value of beans.
+Calculate the cooperative levy.
+Calculate the final amount paid.
+
+OUTPUT:
+Membership status.
+Weight of beans.
+Value of beans.
+Cooperative levy.
+Total amount paid.
+
+PROGRAM RULES 
+Member price is UGX 3200 per kg.
+Non-member price is UGX 3000 Per kg.
+Cooperative levy is 5000.
+Only non-member pay the cooperative levy.
+The levy is charged once per delivery.
+Minmum accepted weight is 10 kg.
+maximum accepted weight is 2000 kg.
+Membership input must be 1 or 0.
+Weight must be a whole number.
+Invalid input must be rejected.
+No receipt or total amount is printed for invalid inputs.
+
+CALCULATION FORMULAS
+Value of beans = weight * price per kg
+Amount paid = value of beans - cooperative levy
+For members:
+Levy = UGX 0
+For non-members:
+Levy = UGX 5000
+Name: Nuwagaba Hamphrey VU-BCD-2607-0095-DAY
