@@ -1,0 +1,55 @@
+START
+    CONSTANT MEMBER_PRICE = 3200
+    CONSTANT NON_MEMBER_PRICE = 3000
+    CONSTANT COOPERATIVE_LEVY = 5000
+    CONSTANT MIN_WEIGHT = 10
+    CONSTANT MAX_WEIGHT = 20000
+
+    DISPLAY "Program: Produce Buying"
+    DISPLAY "Business: "PrimeCrop G23 Farmers Cooperative"
+    DISPLAY "Group: Day cohort Group 23"
+
+    DISPLAY "Cooperative member (1 = yes, 0 = no): "
+    INPUT member
+
+    IF member IS NOT a whole number THEN
+        DISPLAY "Rejected: Cooperative member must be 1 or 0. No slip printed."
+        STOP
+    END IF
+
+    IF member != 1 AND member != 0 THEN
+        DISPLAY "Rejected: Cooperative member is invalid. No slip printed."
+        STOP
+    END IF
+
+    DISPLAY "Weight of beans in kg (10 to 20000): "
+    INPUT weight
+
+    IF weight IS NOT a whole number THEN
+        DISPLAY "Rejected: Weight of beans must be a whole number. No slip printed."
+        STOP
+    END IF
+
+    IF weight < MIN_WEIGHT OR weight > MAX_WEIGHT THEN
+        DISPLAY "Rejected: Weight of beans is out of range. No slip printed."
+        STOP
+    END IF
+
+    IF member = 1 THEN
+        SET price_per_kg = MEMBER_PRICE
+        SET levy = 0
+    ELSE
+        SET price_per_kg = NON_MEMBER_PRICE
+        SET levy = COOPERATIVE_LEVY
+    END IF
+
+    SET value_of_beans = price_per_kg * weight
+    SET amount_paid = value_of_beans - levy
+
+    DISPLAY "--- Receipt (UGX) ---"
+    DISPLAY "Price per kg: ", FORMAT_WITH_COMMAS(price_per_kg), " UGX"
+    DISPLAY "Value of beans: ", FORMAT_WITH_COMMAS(value_of_beans), " UGX"
+    DISPLAY "Levy: ", FORMAT_WITH_COMMAS(levy), " UGX"
+    DISPLAY "Amount paid: ", FORMAT_WITH_COMMAS(amount_paid), " UGX"
+STOP
+

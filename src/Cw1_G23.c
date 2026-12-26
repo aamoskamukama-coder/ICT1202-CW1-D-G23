@@ -16,6 +16,23 @@ void print_with_commas(long long num) {
     }
     }
 
+/* reads one whole number that must be alone on its line */
+int read_whole_number(int *value) {
+    int next;
+
+    if (scanf("%d", value) != 1) {
+        return 0;
+    }
+    
+
+    /* allow trailing spaces, reject anything else */
+    do {
+        next = getchar();
+    } while (next == ' ' || next == '\t' || next == '\r');
+
+    return next == '\n' || next == EOF;
+}
+
 
 int main(void) 
 {
