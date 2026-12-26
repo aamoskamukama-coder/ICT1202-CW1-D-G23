@@ -7,10 +7,27 @@ Role :
 
 What I produced : 
    A flow chart of the whole program includig the ReamMe file illustrating the usage of the flow chart  
-
+  
+   Updating flowchar
+  
+    Correcting pseudocode direction
+  
+   Allocating design decision in the correct direction
 Commit SSH
  1-557381058d485e8129f664d60ebb8139e245bfc5
    Group 23 flow chart
 
  2-39c5d7c4caaf60310dc89123c257d7fcb6100086
    About flow chart
+ 
+3-c0f0bb595b22d67623935c1b72254bb4a28b157e
+    Flow chart updated
+
+ 4-5e73208149571c8af0693f0325631afeafc89960
+    correct directory
+
+ 5-cf5f5e6dd6fafb136953bcb3732cecde32713e54
+   corrected directory
+
+ 6-845bffbb32d7484946005a8e666c171b4d731251
+    About pseudocode
