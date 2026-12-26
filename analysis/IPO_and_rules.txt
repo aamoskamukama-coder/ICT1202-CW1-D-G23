@@ -1,0 +1,62 @@
+IPO AND RULES
+Program  : Produce Buying
+Business : PrimeCrop G23 Farmers Cooperative
+Group    : Day Cohort Group 23
+
+1. PROBLEM STATEMENT
+The cooperative buys beans. The program checks the seller's membership and
+the weight delivered, works out the amount to pay and prints a receipt in UGX.
+
+2. INPUT (in this order)
+Name     Description          Type          Valid values
+member   Cooperative member?  Whole number  1 (yes) or 0 (no)
+weight   Weight of beans, kg  Whole number  10 to 20000 inclusive
+
+3. PROCESS
+  1. Read member and validate it.
+  2. Read weight and validate it.
+  3. Select the price and levy:
+       member = 1 : price_per_kg = 3200, levy = 0
+       member = 0 : price_per_kg = 3000, levy = 5000
+  4. value_of_beans = price_per_kg * weight
+  5. amount_paid    = value_of_beans - levy
+
+4. OUTPUT (receipt, UGX, commas every 3 digits)
+  Price per kg
+  Value of beans
+  Levy
+  Amount paid
+
+5. CONSTANTS
+  MEMBER_PRICE      3200 UGX per kg
+  NON_MEMBER_PRICE  3000 UGX per kg
+  COOPERATIVE_LEVY  5000 UGX (non-members, once per transaction)
+  MIN_WEIGHT        10 kg
+  MAX_WEIGHT        20000 kg
+
+6. BUSINESS RULES
+  R1  Members are paid 3,200 UGX per kg and pay no levy.
+  R2  Non-members are paid 3,000 UGX per kg.
+  R3  Non-members have a 5,000 UGX levy deducted.
+
+7. VALIDATION RULES
+  V1  member must be a whole number.
+  V2  member must be 1 or 0.
+  V3  weight must be a whole number.
+  V4  weight must be from 10 to 20000 kg.
+  When any rule fails, show a "Rejected" message, print no slip and stop.
+
+8. TEST CASES (Case 28, Version D, rows 0 to 9)
+Row member weight  What it checks                Price/kg       Value   Levy        Paid
+0   1      10      Smallest delivery, member        3,200      32,000      0      32,000
+1   0      10      Smallest delivery, non-member    3,000      30,000  5,000      25,000
+2   1      500     Member                           3,200   1,600,000      0   1,600,000
+3   0      500     Non-member                       3,000   1,500,000  5,000   1,495,000
+4   1      20000   Largest delivery, member         3,200  64,000,000      0  64,000,000
+5   0      20000   Largest delivery, non-member     3,000  60,000,000  5,000  59,995,000
+6   1      1234    Member, uneven weight            3,200   3,948,800      0   3,948,800
+7   0      75      Non-member, small delivery       3,000     225,000  5,000     220,000
+8   2      100     Invalid: member must be 1 or 0   Rejected (cooperative member). No slip.
+9   0      9       Invalid: weight below 10 kg      Rejected (weight of beans). No slip.
+
+Money is in UGX. Type weights without commas (1234, not 1,234).
