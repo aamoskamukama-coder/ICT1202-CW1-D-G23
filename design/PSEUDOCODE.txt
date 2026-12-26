@@ -1,0 +1,25 @@
+START
+    CONSTANT MEMBER_PRICE = 3200
+    CONSTANT NON_MEMBER_PRICE = 3000
+    CONSTANT COOPERATIVE_LEVY = 5000
+    CONSTANT MIN_WEIGHT = 10
+    CONSTANT MAX_WEIGHT = 20000
+
+    DISPLAY "Program: Produce Buying"
+    DISPLAY "Business: A produce buyer or farmers' cooperative"
+    DISPLAY "Group: Day cohort Group 23"
+
+    DISPLAY "Cooperative member (1 = yes, 0 = no): "
+    INPUT member
+
+    IF member IS NOT a whole number THEN
+        DISPLAY "Rejected: Cooperative member must be 1 or 0. No slip printed."
+        STOP
+    END IF
+
+    IF member != 1 AND member != 0 THEN
+        DISPLAY "Rejected: Cooperative member is invalid. No slip printed."
+        STOP
+    END IF
+
+    DISPLAY "Weight of beans in kg (10 to 20000): "
