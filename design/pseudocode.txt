@@ -6,7 +6,7 @@ START
     CONSTANT MAX_WEIGHT = 20000
 
     DISPLAY "Program: Produce Buying"
-    DISPLAY "Business: A produce buyer or farmers' cooperative"
+    DISPLAY "Business: "PrimeCrop G23 Farmers Cooperative"
     DISPLAY "Group: Day cohort Group 23"
 
     DISPLAY "Cooperative member (1 = yes, 0 = no): "
