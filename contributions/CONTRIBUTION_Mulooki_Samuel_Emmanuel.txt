@@ -9,7 +9,7 @@ What I Produced:
 -Program then calculates VALUE OF BEANS and AMOUNT PAID then prints a receipt in UGX.
 
 My Main Commits ( short commit IDs )
--'1dbd648' - personl test raw for Mulooki Samuel Emmanuel 
+-'0dfaefc' - personl test raw for Mulooki Samuel Emmanuel 
 -'6a1061b' - added the print_with_commas to display amounts with seperators and also defined constants for prices,cooperative levy and weight limits.
 -'b87d2b8' - Added a function to read a whole number from input.
 - 'e4eced1'- IPO table for Version D
