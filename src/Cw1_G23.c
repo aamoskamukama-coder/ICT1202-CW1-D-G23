@@ -8,7 +8,8 @@ void print_with_commas(long long num) {
     char text[32];
     int len = sprintf(text, "%lld", num);
 
-    for (int i = 0; i < len; i++) {
+    int i;
+    for (i = 0; i < len; i++) {
         if (i > 0 && (len - i) % 3 == 0) {
             printf(",");
         }
