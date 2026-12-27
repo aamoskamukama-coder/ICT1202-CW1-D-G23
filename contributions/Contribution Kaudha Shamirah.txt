@@ -1,0 +1,27 @@
+Name:Kaudha Shamirah
+Reg No:VU-BSF-2607-5192-DAY
+Role:Designer
+   
+My Part -Designer Decision:
+I designed how the beans section will work in the produce Buying program.
+
+My Design Decisions:
+1.Beans will have two prices - member price and non member price
+2.Members get a discount on beans while non members pay full
+3.The program will ask the user : Are you a member? Yes/No
+4.The program will ask: How many Kgs of Beans?
+5. The program will calculate :Total = price * kgs
+6.The program will show the total to the user clearly
+
+Why I chose the design:
+I chose this design because it is simple and easy for a buyer to understand. It follows the same pattern as the other produce,so the whole program looks the same and easy to use.
+
+What I produced:
+Design Desision Document for beans in design folder
+Test screenshots to prove my design works
+Instructions on how to run the program to README
+
+My main commits (short commit IDs):
+"59a79b7" - Add screenshots for beans section
+"982133c"-Add how to run instructions to README
+"7187b6e"add design decision for beans
