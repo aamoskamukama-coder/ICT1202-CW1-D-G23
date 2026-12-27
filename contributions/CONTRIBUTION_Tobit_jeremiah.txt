@@ -1,0 +1,21 @@
+CONTRIBUTION STATEMENT
+
+Course: ICT 1202 - Programming Fundamentals
+Coursework: Coursework One - Decision Problems
+Case: 28 - Produce Buying
+Group: Day Cohort Group 23
+Role: Tester
+
+My Contributions
+
+1. Compiled Cw1_G23.c in Dev-C++ with 0 errors and 0 warnings.
+2. Tested a weight of 60000 kg, which was correctly rejected as out of range.
+
+Conclusion
+
+I contributed to the testing of our group's Produce Buying program.
+
+Name: Okiror Tobit Jeremiah
+Registration Number: VU-BCD-2607-4939-DAY
+GitHub Username: tobiellomel-star
+Date: Sunday, 27th December 2026
