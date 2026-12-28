@@ -1,0 +1,20 @@
+CONTRIBUTION STATEMENT
+
+Course: ICT 1202 – Programming Fundamentals
+Coursework: Coursework One – Decision Problems
+Case: 28 – Produce Buying
+Group: Day Cohort Group 23
+Role: tester
+
+My Contributions
+
+1. Tested the C program using Cxxdroid.      6027895
+2. Captured screenshots as evidence of testing.  6027895
+
+Conclusion
+
+I contributed to the documentation and testing of our group's Produce Buying program.
+
+Name: Awor Monica
+Registration Number: VU-BBC-2607-5548-DAY
+GitHub Username: 
