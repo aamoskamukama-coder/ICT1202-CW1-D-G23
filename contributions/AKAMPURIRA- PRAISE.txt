@@ -1,0 +1,14 @@
+Name: 
+      AKAMPURIRA PRAISE
+REG NO: 
+      VU-BSF-2607-1670-DAY 
+Role : 
+       PSEUDOCODE DESIGN
+
+What I produced : 
+   
+   I designed the pseudocode and provided an evidence of my tests shown by the screen shoot
+Commit SSH
+ d425b64bd85ee568926c66f2448d469b4781f47f
+ab95c784d9b79ce8856643502675fe7f1fe56b78
+72595a9a37ad600e2b59faa49af16f4a5f5800b4
