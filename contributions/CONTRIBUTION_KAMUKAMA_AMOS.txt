@@ -1,0 +1,17 @@
+# CONTRIBUTION STATEMENT
+
+Name: KAMUKAMA AMOS 
+Reg. number: VU-BCD-2607-4766-DAY 
+Role: GROUP LEADER
+      pseudocode design
+
+What I produced:
+- created the repository
+- created the five folders
+- tagged the final commit
+- came up with the pseudocode decision
+
+My main commits (short commit IDs):
+-ddcdfb5097f35375175404379406f3554d0f21c5
+-7a77be59b355eff67e9eab4072b4f663b8374779
+-04442395d53034af91c149694e5f5e76c204a92e
